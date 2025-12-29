@@ -4,7 +4,7 @@
 
 ### *Help us make digital screaming better for everyone*
 
-![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-ff4d3a? style=for-the-badge)
+![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-ff4d3a?style=for-the-badge)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-b23a2f?style=for-the-badge)
 
 </div>
